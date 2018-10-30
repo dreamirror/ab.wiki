@@ -1,1 +1,2 @@
-Welcome to the ab wiki!
+打包之后的bundleinfo 文件读取出来是乱码
+bundleinfo.txt 没有出现乱码的情况
